@@ -6,5 +6,5 @@
 
 [Click here for the installation guide](wiki/Installation-Guide)
 
-extra information link
+[Click here for extra information](wiki/Extra-Information)
 
