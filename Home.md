@@ -4,3 +4,7 @@
 ## Here we will have our User Docs that outline directions for the system with an installation guide and extra information about the project.
 
 
+link to the installation guide
+
+extra information link
+
