@@ -4,4 +4,4 @@
 
 2. Once downloaded, unzip the folder and navigate into the folder and double click on "Project Arizona.exe"
 
-![](https://github.com/Jmorgan97/QWERTY-Committee/screenshots/game_files_scrnshot.png)
+![](https://github.com/Jmorgan97/QWERTY-Committee/blob/main/screenshots/game_files_scrnshot.png)
