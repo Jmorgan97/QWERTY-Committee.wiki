@@ -1,0 +1,1 @@
+In order to run the demo of the game that we showed at the expo, you can download the zip file of the game here.
